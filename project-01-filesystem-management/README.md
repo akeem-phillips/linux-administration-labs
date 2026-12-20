@@ -103,9 +103,11 @@ I also refreshed my understanding of the mv command for renaming files.
 
 ## Additional Learning
 
-- Practiced inspecting Linux system logs and understanding journalctl.
-- Explored the /var/log directory.
-- Learned about the systemd journal and basic log filtering.
+Identified further topics for Linux administration practice:
+
+- Exploring the /var/log directory.
+- Using journalctl to inspect system logs.
+- Filtering logs by service, priority, and boot session.
 
 Note: Sample log entries in the lab documentation were illustrative examples, not logs collected from a production server.
 
